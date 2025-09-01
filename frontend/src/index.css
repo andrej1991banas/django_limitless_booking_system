@@ -1,0 +1,365 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  
+  /* Custom color variables */
+  --primary-color: #bf9b30; /* Green for buttons and navbar */
+  --primary-hover: #997b29; /* Darker green for hover */
+  --link-color: #997b29; /* Your link color */
+  --link-hover: #ffffff; /* Your link hover color */
+  --text-color: #C0C0C0; /* Text color for buttons */
+  --navbar-bg: #352b0e; /* Navbar background */
+  --navbar-text: #ffffff; /* Navbar text */
+  --navbar-text-hover: #bf9b30; /* Navbar text hover */
+  --glow-color: #C0C0C0;
+  --glow-color2: #5a5858;
+  --background-color: #c9c7c4;
+  --border-color:  #997b29;
+  --card-color: #c0b9a7;
+  /* New footer variables */
+  --footer-bg: #352b0e; /* Dark footer for dark mode */
+  --footer-text: #ffffff; /* White text for footer */
+  --footer-link: var(--link-color); /* Match button/link color */
+  --footer-link-hover: var(--link-hover); /* Match button/link hover */
+}
+
+a {
+  font-weight: 500;
+  color: #997b29;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s;
+}
+button:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto var(--primary-hover);
+}
+
+.btn-primary {
+  background-color: #bf9b30 !important; 
+  border-color: #C0C0C0 !important;
+ }
+.btn-primary:hover {
+  background-color: #997b29 !important; 
+  border-color: #997b29 !important;
+  box-shadow: 0 0 2px 2px var(--glow-color)  !important;
+} 
+
+.btn-secondary {
+  background-color: #615d4f !important; 
+  border-color: #C0C0C0 !important;
+ }
+.btn-secondary:hover {
+  background-color: #997b29 !important; 
+  border-color: #997b29 !important;
+  box-shadow: 0 0 2px 2px var(--glow-color)  !important;
+} 
+
+.btn-success {
+  background-color: #bf9b30 !important; 
+  border-color: #C0C0C0 !important;
+ }
+.btn-success:hover {
+  background-color: #997b29 !important; 
+  border-color: #997b29 !important;
+  box-shadow: 0 0 2px 2px var(--glow-color) !important;
+} 
+
+
+.btn-outline-success {
+  background-color: #ffffff !important; 
+  border-color: #997b29 !important;
+  color: #997b29 !important;
+ }
+.btn-outline-success:hover {
+  background-color: #bf9b30!important; 
+  border-color: #997b29 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 2px 2px #c0c0c0 !important;
+} 
+
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--background-color); /* Use variable */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #ffffff;
+    background-color: var( --background-color) !important;
+    /* --background-color: #e7ae01 !important; */
+  }
+}
+
+
+
+
+/* NAVBAR SeCTION */
+
+.navbar {
+  background-color: var(--navbar-bg)!important;
+}
+.navbar-brand,
+.nav-link {
+  color: var(--navbar-text) !important;
+}
+.nav-link:hover {
+  color: var(--navbar-text-hover) !important;
+}
+
+/* Override Bootstrap's bg-primary if used */
+.navbar.bg-primary {
+  background-color: var(--navbar-bg) !important;
+} 
+
+
+/* FOOTER SECTION */
+.footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 1rem;
+}
+.footer a {
+  color: var(--footer-link);
+  text-decoration: none;
+}
+.footer a:hover {
+  color: var(--footer-link-hover);
+}
+
+/* Override Bootstrap footer classes if used */
+.bg-dark.footer {
+  background-color: var(--footer-bg) !important;
+  color: var(--footer-text) !important;
+}
+.bg-light.footer {
+  background-color: var(--footer-bg) !important;
+  color: var(--footer-text) !important;
+}
+
+
+
+
+.card {
+  background-color: var(--card-color) !important;
+  border-color: #997b29 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.card2 {
+  background-color: #c9c2ad !important;
+  border-color: #000000 !important;
+  box-shadow: 0 0 15px 5px  #070707;
+  color: #000000 !important;
+  border-radius: 0.80rem;
+}
+
+.cardMain {
+  background-color: #ffffff !important;
+  border-color: #997b29 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+  border-radius: 0.80rem;
+}
+
+.cardBlue {
+  background-color: #a4a5ff !important;
+  border-color: #997b29 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardPurple {
+  background-color: #c8a7e7 !important;
+  border-color: #7720aa !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardYellow {
+  background-color: #ece1a2 !important;
+  border-color: #997b29 !important;
+  color: #000000 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardGreen {
+  background-color: #a7d68b !important;
+  border-color: #997b29 !important;
+  color: #030303 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardRed {
+  background-color: #f3a5a5 !important;
+  border-color: 30px #997b29 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardOrange {
+  background-color: #f1aed7 !important;
+  border-color: #997b29 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardWhite {
+  background-color: #ffffff !important;
+  border-color: #997b29 !important;
+  color: #000000 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardBlack {
+  background-color: #000000 !important;
+  border-color: #997b29 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardSilver {
+  background-color: #bdb9ae !important;
+  border-color: #997b29 !important;
+  color: #000000 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+.cardGold {
+  background-color: #bbb193 !important;
+  border-color: #997b29 !important;
+  color: #eee6e6 !important;
+  box-shadow: 0 0 5px 3px var(--glow-color2) !important;
+}
+
+
+
+
+.btn-blue {
+  background-color: #282bd3 !important; 
+  border-color: #997b29;
+  color: #FFD700 !important;
+ }
+
+ .btn-purple {
+  background-color: #7720aa !important; 
+  border-color: #997b29;
+  color: #FFD700 !important;
+ }
+
+
+ .btn-yellow {
+  background-color: #ffff00 !important; 
+  border-color: #997b29;
+  color: #000000 !important;
+ }
+
+ .btn-green {
+  background-color: #58c01c !important; 
+  border-color: #997b29;
+  color: #030303 !important;
+ }
+
+ .btn-red {
+  background-color: #c51212 !important; 
+  border-color: #997b29;
+  color: #ffffff !important;
+ }
+
+ .btn-orange {
+  background-color: #e037b6 !important; 
+  border-color: #997b29;
+  color: #ffffff !important;
+ }
+
+ .btn-white {
+  background-color: #ffffff !important; 
+  border-color: #997b29;
+  color: #000000 !important;
+ }
+
+ .btn-black {
+  background-color: #000000 !important; 
+  border-color: #997b29;
+  color: #ffffff !important;
+ }
+
+ .btn-silver {
+  background-color: #bdb9ae !important; 
+  border-color: #997b29;
+  color: #000000 !important;
+ }
+
+ .btn-gold {
+  background-color: #997b29;
+  border-color: #997b29;
+  color: #eee6e6 !important;
+ }
+
+
+
+ .modal-body {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columns, equal width */
+  gap: 16px; /* Space between cards */
+  padding: 16px; /* Adjust padding */
+}
+
+/* Responsive design: 1 column on small screens */
+@media (max-width: 768px) {
+  .modal-body {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}

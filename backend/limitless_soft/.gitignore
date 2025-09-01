@@ -1,0 +1,8 @@
+.env
+venv
+*.exe
+backend/limitless_soft/media/
+__pycache__/
+*.pyc
+*.log
+*.sqlite3
