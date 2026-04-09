@@ -41,13 +41,12 @@ class RegisterSerializer(serializers.ModelSerializer):
     
     def create(self, validated_data):
         # Use the formatted full_name (already processed by validator)
-       
+
         user = CustomUser.objects.create(
             full_name = validated_data['full_name'],
             email = validated_data['email'],
+            username = validated_data['email'],
         )
-        
-        user.username=user.email
 
         # Set password securely
         user.set_password(validated_data['password'])
@@ -88,21 +87,6 @@ class GymProfileSerializer(serializers.ModelSerializer):
     class Meta:
         model = GymProfile
         fields = ['id', 'facility', 'gym_name', 'established', 'description', 'opening_hours', 'gallery']
-
-
-
-class CustomUserMemberSerializer(serializers.ModelSerializer):
-
-    class Meta:
-        model = CustomUser
-        fields = [
-            'id',
-            'full_name',
-            'email',
-            'otp',
-            'is_trainer',
-            'is_trainer_level_3',
-        ]
 
 
 

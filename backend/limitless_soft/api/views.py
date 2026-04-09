@@ -96,6 +96,7 @@ class RegisterView(generics.CreateAPIView):
     API for user creation and Member creation at the same time. Member linked with user instance
     """
     serializer_class = api_serializer.RegisterSerializer
+    permission_classes = [AllowAny]
 
     def post(self, request, *args, **kwargs):
         serializer = self.get_serializer(data=request.data)
@@ -137,7 +138,7 @@ class PasswordResetEmailVerifyAPIView(generics.RetrieveAPIView):
         
         user.save()
 
-        link = f"http://localhost:5173/create-new-password/?otp={user.otp}&uuidb64={uuidb64}&=refresh_token{refresh_token}"
+        link = f"http://localhost:5173/create-new-password/?otp={user.otp}&uuidb64={uuidb64}&refresh_token={refresh_token}"
         # Decide whether to send email or return the link
         if settings.SEND_RESET_EMAIL:
             # Send the email (you can replace this block with email logic)
@@ -181,7 +182,7 @@ class PasswordChangeAPIView(generics.CreateAPIView):
 
         if user:
             user.set_password(password)
-            user.otp =""
+            user.otp = None
 
             user.save()
 
